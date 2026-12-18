@@ -1,1 +1,2 @@
 Welcome to Git merge conflict demo
+Welcome to Git merge conflict demo -feature A
